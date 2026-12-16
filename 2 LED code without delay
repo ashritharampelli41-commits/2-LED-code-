@@ -1,0 +1,16 @@
+#define led 6
+#define led 7
+
+void setup()
+{
+  pinMode(led , OUTPUT);
+  pinMode(led , OUTPUT);
+}
+
+void loop()
+{
+  digitalWrite(led , HIGH);
+  digitalWrite(led ,  HIGH);
+  digitalWrite(led , LOW);
+  digitalWrite(led , LOW);
+}
